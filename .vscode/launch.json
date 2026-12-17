@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Railway Freight System (Tomcat 10)",
+            "request": "launch",
+            "mainClass": "com.railway.ServerRunner",
+            "projectName": "railway-freight-system"
+        }
+    ]
+}
